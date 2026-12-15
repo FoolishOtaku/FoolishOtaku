@@ -1,59 +1,35 @@
 <p align="center">
   <a href="https://gbrian.dev">
-    <img src="./assets/hero-calling-card.svg" alt="FoolishOtaku — Gillbrian | Game Dev & CS Student" width="100%" />
+    <img src="./assets/guild-card.svg" alt="Adventurer's Guild Registry Card — Gillbrian (@FoolishOtaku)" width="100%" />
   </a>
 </p>
 
-<p align="center">
-  <img src="./assets/status-window.svg" alt="Character Status Window and Phantom Parameters" width="100%" />
-</p>
+CS student and game developer out of Bandung, building systems, tools, and games with ASE Lab.
 
-<p align="center">
-  <img src="./assets/skill-arsenal.svg" alt="Equipped Skills and Tech Stack" width="100%" />
-</p>
+> *May your builds overflow with curses and blessings.*
 
-<p align="center">
-  <a href="https://github.com/FoolishOtaku/project-umbra">
-    <img src="./assets/quest-umbra.svg" alt="Main Palace Highlight Quest: Project Umbra" width="100%" />
-  </a>
-</p>
+### Quest Board
 
-<p align="center">
-  <a href="https://github.com/FoolishOtaku/Project_Quartermaster">
-    <img src="./assets/quest-quartermaster.svg" alt="Side Quest 01: Project Quartermaster" width="49%" />
-  </a>
-  <img src="./assets/quest-asebot.svg" alt="Side Quest 02: ASE Bot" width="49%" />
-</p>
+> **Featured — [Project Umbra](https://github.com/FoolishOtaku/project-umbra)**  
+> `Unity` · `C#` · `ShaderLab / HLSL` · `Aseprite` · `Figma`  
+> Game project built with Team Umbra at ASE Lab. Working on the game design side: core mechanics, world structure, NPC/item/event data, and UI/UX flow.
 
-<p align="center">
-  <a href="https://gbrian.dev">
-    <img src="./assets/link-website.svg" alt="Website: gbrian.dev" width="23.5%" />
-  </a>
-  <a href="https://www.linkedin.com/in/goat-brian/">
-    <img src="./assets/link-linkedin.svg" alt="LinkedIn: /in/goat-brian" width="23.5%" />
-  </a>
-  <img src="./assets/link-discord.svg" alt="Discord: sirterikster" width="23.5%" />
-  <a href="mailto:gillbrian079@gmail.com">
-    <img src="./assets/link-email.svg" alt="Email: gillbrian079@gmail.com" width="23.5%" />
-  </a>
-</p>
+| Quest | Status | Stack | Notes |
+| :--- | :--- | :--- | :--- |
+| **[Project Quartermaster](https://github.com/FoolishOtaku/Project_Quartermaster)** | Active | Systems / Tooling | Logistics and gear management project. |
+| **ASE Bot** | Deployed | Python / JS / Discord | Utility and workflow bot built for ASE Lab. |
 
-<p align="center">
-  <img src="./assets/footer-calling-card.svg" alt="Looking Cool, FoolishOtaku!" width="100%" />
-</p>
+### Loadout
 
-<details>
-  <summary>▸ <b>OPEN CONFIDANT LOG</b> (Copyable Contacts &amp; Lore Key)</summary>
-  <br />
+- **Core:** `Python` · `Java` · `C++`
+- **Game Dev:** `C#` · `Unity` · `ShaderLab / HLSL` · `Aseprite` · `Figma`
+- **Other:** `Go` · `JavaScript` · `NixOS` · `Git`
 
-  - **Portfolio:** [`https://gbrian.dev`](https://gbrian.dev)
-  - **LinkedIn:** [`linkedin.com/in/goat-brian`](https://www.linkedin.com/in/goat-brian/)
-  - **Discord:** `sirterikster`
-  - **Email:** `gillbrian079@gmail.com`
+### Guild Contacts
 
-  **Easter Egg Key:**
-  - **Persona 5 (Joker):** `Arcana 0 · The Fool [愚者]`, ransom-note Calling Card typography, Phantom Star, and 5-axis Phantom Parameters radar.
-  - **Made in Abyss (Bondrewd):** `White Whistle · 黎明卿` hanko seal and *"Subarashii... The rumble of scientific triumph."*
-  - **Hatsune Miku:** `#39C5BB` BGM equalizer (`01 · MIKU [39Hz]`), `SP 390 / 390`, and `[01] Vocaloid Focus` passive.
+- **Website:** [gbrian.dev](https://gbrian.dev)
+- **LinkedIn:** [linkedin.com/in/goat-brian](https://www.linkedin.com/in/goat-brian/)
+- **Discord:** `sirterikster`
+- **Email:** [gillbrian079@gmail.com](mailto:gillbrian079@gmail.com)
 
-</details>
+<p align="center"><sub><i>Take your time.</i></sub></p>
