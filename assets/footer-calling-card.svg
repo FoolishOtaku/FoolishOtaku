@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" role="img" aria-label="Phantom Sign-Off Footer">
+  <defs>
+    <style>
+      .display { font-family: 'Impact', 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'Consolas', 'SFMono-Regular', 'Menlo', 'Liberation Mono', monospace; }
+      .jp { font-family: 'Yu Gothic', 'Meiryo', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif; }
+
+      @keyframes starSpin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes barGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .mini-star {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: starSpin 18s linear infinite;
+      }
+      .glow-line { animation: barGlow 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <polygon points="10,8 894,4 888,80 4,82" fill="#E60012"/>
+  <polygon points="4,2 888,0 882,74 0,76" fill="#0B0B0E" stroke="#FAFAFA" stroke-width="2.5"/>
+
+  <!-- Left Mini Star -->
+  <g transform="translate(38, 38)">
+    <polygon class="mini-star" points="0,-16 4,-5 15,-5 6,2 10,13 0,6 -10,13 -6,2 -15,-5 -4,-5" fill="#E60012" stroke="#FAFAFA" stroke-width="1.2"/>
+  </g>
+
+  <!-- Sign-off Copy -->
+  <text x="68" y="34" fill="#FAFAFA" class="display" font-size="18" letter-spacing="1">"LOOKING COOL, FOOLISHOTAKU!"</text>
+  <text x="68" y="54" fill="#9CA3AF" class="mono" font-size="11" font-weight="700">THE RUMBLE OF SCIENTIFIC TRIUMPH  //  TAKE YOUR HEART</text>
+
+  <!-- Right Stamp -->
+  <g transform="translate(698, 20) skewX(-12)">
+    <rect x="0" y="0" width="164" height="36" fill="#121218" stroke="#FAFAFA" stroke-width="1.5"/>
+    <rect class="glow-line" x="0" y="0" width="6" height="36" fill="#E60012"/>
+    <rect class="glow-line" x="158" y="0" width="6" height="36" fill="#39C5BB"/>
+    <text x="82" y="23" text-anchor="middle" fill="#FAFAFA" class="jp" font-size="13" font-weight="700">愚者 · 黎明卿 · 01</text>
+  </g>
+</svg>

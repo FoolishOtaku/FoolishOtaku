@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="58" viewBox="0 0 214 58" role="img" aria-label="Email: gillbrian079@gmail.com">
+  <defs>
+    <style>
+      .display { font-family: 'Impact', 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'Consolas', 'SFMono-Regular', 'Menlo', 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+  <polygon points="10,6 212,4 206,54 4,56" fill="#E60012"/>
+  <polygon points="6,2 208,0 202,50 0,52" fill="#0B0B0E" stroke="#FAFAFA" stroke-width="2"/>
+  <polygon points="6,2 20,2 14,50 0,50" fill="#FAFAFA"/>
+  <text x="24" y="20" fill="#9CA3AF" class="mono" font-size="10" font-weight="700" letter-spacing="1">CONFIDANT // EMAIL</text>
+  <text x="24" y="38" fill="#FAFAFA" class="mono" font-size="11" font-weight="700">gillbrian079@gmail.com</text>
+</svg>

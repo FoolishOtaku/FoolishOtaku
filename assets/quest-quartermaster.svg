@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="190" viewBox="0 0 440 190" role="img" aria-label="Side Quest 01: Project Quartermaster">
+  <defs>
+    <pattern id="qm-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#FAFAFA" opacity="0.06"/>
+    </pattern>
+    <style>
+      .display { font-family: 'Impact', 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', sans-serif; }
+      .ui { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Consolas', 'SFMono-Regular', 'Menlo', 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- Frame -->
+  <polygon points="10,10 436,6 430,186 4,188" fill="#E60012"/>
+  <polygon points="4,4 430,2 424,180 0,182" fill="#0B0B0E" stroke="#FAFAFA" stroke-width="2.5"/>
+  <polygon points="4,4 430,2 424,180 0,182" fill="url(#qm-dots)"/>
+
+  <!-- Header Badges -->
+  <g transform="translate(18, 16) skewX(-12)">
+    <rect x="0" y="0" width="138" height="24" fill="#E60012"/>
+    <text x="69" y="16" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11" font-weight="700">SIDE QUEST // 01</text>
+  </g>
+  <g transform="translate(342, 16) skewX(-12)">
+    <rect x="0" y="0" width="68" height="24" fill="#262630" stroke="#FAFAFA" stroke-width="1.2"/>
+    <text x="34" y="16" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">ACTIVE</text>
+  </g>
+
+  <!-- Title -->
+  <text x="20" y="74" fill="#FAFAFA" class="display" font-size="25" letter-spacing="1">PROJECT QUARTERMASTER</text>
+  <rect x="20" y="82" width="110" height="3" fill="#E60012"/>
+
+  <!-- Description -->
+  <text x="20" y="106" fill="#9CA3AF" class="ui" font-size="12.5">Systems, loadout &amp; logistics tooling project</text>
+  <text x="20" y="124" fill="#9CA3AF" class="ui" font-size="12.5">built for organized gear &amp; workflow tracking.</text>
+
+  <!-- Bottom Row -->
+  <g transform="translate(20, 142) skewX(-12)">
+    <rect x="0" y="0" width="144" height="24" fill="#121218" stroke="#262630" stroke-width="1.2"/>
+    <text x="72" y="16" text-anchor="middle" fill="#9CA3AF" class="mono" font-size="10.5" font-weight="700">SYSTEMS · TOOLING</text>
+  </g>
+
+  <g transform="translate(290, 142) skewX(-12)">
+    <rect x="0" y="0" width="118" height="24" fill="#FAFAFA"/>
+    <text x="59" y="16" text-anchor="middle" fill="#0B0B0E" class="display" font-size="12.5" letter-spacing="0.6">VIEW REPO ↗</text>
+  </g>
+</svg>

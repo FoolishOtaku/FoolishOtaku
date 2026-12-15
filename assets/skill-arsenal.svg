@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Equipped Skills and Tech Stack">
+  <defs>
+    <pattern id="halftone-bg" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.1" fill="#FAFAFA" opacity="0.05"/>
+    </pattern>
+    <style>
+      .display { font-family: 'Impact', 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', sans-serif; }
+      .ui { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Consolas', 'SFMono-Regular', 'Menlo', 'Liberation Mono', monospace; }
+      .jp { font-family: 'Yu Gothic', 'Meiryo', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif; }
+
+      @keyframes mikuPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      .miku-dot { animation: mikuPulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Manga Panel -->
+  <polygon points="12,10 894,6 888,264 6,266" fill="#E60012"/>
+  <polygon points="6,4 888,2 882,258 2,260" fill="#0B0B0E" stroke="#FAFAFA" stroke-width="2.5"/>
+  <polygon points="6,4 888,2 882,258 2,260" fill="url(#halftone-bg)"/>
+
+  <!-- Header Tab -->
+  <g transform="translate(20, 14) skewX(-12)">
+    <rect x="0" y="0" width="320" height="30" fill="#E60012" stroke="#FAFAFA" stroke-width="2"/>
+    <text x="14" y="21" fill="#FAFAFA" class="display" font-size="17" letter-spacing="1">EQUIPPED SKILLS</text>
+    <text x="184" y="20" fill="#0B0B0E" class="jp" font-size="12" font-weight="700">// 装備スキル</text>
+  </g>
+  <text x="862" y="34" text-anchor="end" fill="#9CA3AF" class="mono" font-size="11" font-weight="700">CORE LOADOUT + REPO ARSENAL</text>
+
+  <!-- CORE LANGUAGES (4 Cards) -->
+  <text x="24" y="64" fill="#9CA3AF" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">▸ PRIMARY LANGUAGES</text>
+
+  <!-- Card 1: PYTHON -->
+  <g transform="translate(24, 74)">
+    <polygon points="6,0 202,0 196,64 0,64" fill="#121218" stroke="#FAFAFA" stroke-width="1.8"/>
+    <polygon points="6,0 14,0 8,64 0,64" fill="#E60012"/>
+    <text x="20" y="24" fill="#FAFAFA" class="display" font-size="18" letter-spacing="0.8">PYTHON</text>
+    <text x="186" y="22" text-anchor="end" fill="#E60012" class="mono" font-size="10.5" font-weight="700">MAIN</text>
+    <text x="20" y="40" fill="#9CA3AF" class="mono" font-size="10">Scripts · Bots · ML</text>
+    <!-- Segmented P5 Bar (9/10) -->
+    <g transform="translate(20, 48) skewX(-16)">
+      <rect x="0" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="17" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="34" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="51" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="68" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="85" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="102" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="119" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="136" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="153" y="0" width="14" height="7" fill="#262630"/>
+    </g>
+  </g>
+
+  <!-- Card 2: JAVA -->
+  <g transform="translate(238, 74)">
+    <polygon points="6,0 202,0 196,64 0,64" fill="#121218" stroke="#FAFAFA" stroke-width="1.8"/>
+    <polygon points="6,0 14,0 8,64 0,64" fill="#E60012"/>
+    <text x="20" y="24" fill="#FAFAFA" class="display" font-size="18" letter-spacing="0.8">JAVA</text>
+    <text x="186" y="22" text-anchor="end" fill="#E60012" class="mono" font-size="10.5" font-weight="700">MAIN</text>
+    <text x="20" y="40" fill="#9CA3AF" class="mono" font-size="10">OOP · Systems · Lab</text>
+    <g transform="translate(20, 48) skewX(-16)">
+      <rect x="0" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="17" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="34" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="51" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="68" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="85" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="102" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="119" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="136" y="0" width="14" height="7" fill="#262630"/>
+      <rect x="153" y="0" width="14" height="7" fill="#262630"/>
+    </g>
+  </g>
+
+  <!-- Card 3: C++ -->
+  <g transform="translate(452, 74)">
+    <polygon points="6,0 202,0 196,64 0,64" fill="#121218" stroke="#FAFAFA" stroke-width="1.8"/>
+    <polygon points="6,0 14,0 8,64 0,64" fill="#E60012"/>
+    <text x="20" y="24" fill="#FAFAFA" class="display" font-size="18" letter-spacing="0.8">C++</text>
+    <text x="186" y="22" text-anchor="end" fill="#E60012" class="mono" font-size="10.5" font-weight="700">MAIN</text>
+    <text x="20" y="40" fill="#9CA3AF" class="mono" font-size="10">Algorithms · Structures</text>
+    <g transform="translate(20, 48) skewX(-16)">
+      <rect x="0" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="17" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="34" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="51" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="68" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="85" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="102" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="119" y="0" width="14" height="7" fill="#E60012"/>
+      <rect x="136" y="0" width="14" height="7" fill="#262630"/>
+      <rect x="153" y="0" width="14" height="7" fill="#262630"/>
+    </g>
+  </g>
+
+  <!-- Card 4: C# -->
+  <g transform="translate(666, 74)">
+    <polygon points="6,0 202,0 196,64 0,64" fill="#121218" stroke="#FAFAFA" stroke-width="1.8"/>
+    <polygon points="6,0 14,0 8,64 0,64" fill="#FAFAFA"/>
+    <text x="20" y="24" fill="#FAFAFA" class="display" font-size="18" letter-spacing="0.8">C#</text>
+    <text x="186" y="22" text-anchor="end" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">UNITY</text>
+    <text x="20" y="40" fill="#9CA3AF" class="mono" font-size="10">Gameplay · Project Umbra</text>
+    <g transform="translate(20, 48) skewX(-16)">
+      <rect x="0" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="17" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="34" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="51" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="68" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="85" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="102" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="119" y="0" width="14" height="7" fill="#FAFAFA"/>
+      <rect x="136" y="0" width="14" height="7" fill="#262630"/>
+      <rect x="153" y="0" width="14" height="7" fill="#262630"/>
+    </g>
+  </g>
+
+  <!-- SECONDARY GEAR / ENGINES & TOOLS -->
+  <text x="24" y="160" fill="#9CA3AF" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">▸ ENGINES, SHADERS &amp; FIELD GEAR</text>
+
+  <g transform="translate(26, 170) skewX(-12)">
+    <!-- Chip 1: UNITY -->
+    <rect x="0" y="0" width="82" height="28" fill="#FAFAFA" stroke="#0B0B0E" stroke-width="1.5"/>
+    <text x="41" y="19" text-anchor="middle" fill="#0B0B0E" class="display" font-size="13" letter-spacing="0.8">UNITY</text>
+
+    <!-- Chip 2: SHADERLAB / HLSL -->
+    <rect x="92" y="0" width="146" height="28" fill="#121218" stroke="#E60012" stroke-width="1.5"/>
+    <text x="165" y="19" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700">SHADERLAB / HLSL</text>
+
+    <!-- Chip 3: ASEPRITE -->
+    <rect x="248" y="0" width="96" height="28" fill="#121218" stroke="#FAFAFA" stroke-width="1.5"/>
+    <text x="296" y="19" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700">ASEPRITE</text>
+
+    <!-- Chip 4: GO -->
+    <rect x="354" y="0" width="58" height="28" fill="#121218" stroke="#FAFAFA" stroke-width="1.5"/>
+    <text x="383" y="19" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700">GO</text>
+
+    <!-- Chip 5: JAVASCRIPT -->
+    <rect x="422" y="0" width="110" height="28" fill="#121218" stroke="#FAFAFA" stroke-width="1.5"/>
+    <text x="477" y="19" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700">JAVASCRIPT</text>
+
+    <!-- Chip 6: FIGMA -->
+    <rect x="542" y="0" width="76" height="28" fill="#121218" stroke="#FAFAFA" stroke-width="1.5"/>
+    <text x="580" y="19" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700">FIGMA</text>
+
+    <!-- Chip 7: NIXOS -->
+    <rect x="628" y="0" width="78" height="28" fill="#121218" stroke="#E60012" stroke-width="1.5"/>
+    <text x="667" y="19" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700">NIXOS</text>
+
+    <!-- Chip 8: GIT -->
+    <rect x="716" y="0" width="64" height="28" fill="#E60012" stroke="#FAFAFA" stroke-width="1.5"/>
+    <text x="748" y="19" text-anchor="middle" fill="#FAFAFA" class="display" font-size="13" letter-spacing="0.8">GIT</text>
+  </g>
+
+  <!-- Passive Skill Strip (Miku Easter Egg) -->
+  <g transform="translate(22, 214)">
+    <rect x="0" y="0" width="840" height="30" fill="#121218" stroke="#39C5BB" stroke-width="1.5"/>
+    <rect x="0" y="0" width="8" height="30" fill="#39C5BB"/>
+    <circle class="miku-dot" cx="24" cy="15" r="4" fill="#39C5BB"/>
+    <text x="36" y="19" fill="#39C5BB" class="mono" font-size="11.5" font-weight="700">PASSIVE [01] VOCALOID FOCUS</text>
+    <text x="272" y="19" fill="#FAFAFA" class="ui" font-size="12">▸ +39% Late-Night Debugging, Shader Tinkering &amp; Game Worldbuilding</text>
+  </g>
+</svg>

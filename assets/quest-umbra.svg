@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Highlight Quest: Project Umbra">
+  <defs>
+    <pattern id="umbra-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="#E60012" opacity="0.22"/>
+    </pattern>
+    <style>
+      .display { font-family: 'Impact', 'Arial Black', 'Segoe UI Black', 'Helvetica Neue', sans-serif; }
+      .ui { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Consolas', 'SFMono-Regular', 'Menlo', 'Liberation Mono', monospace; }
+
+      @keyframes eclipsePulse {
+        0%, 100% { stroke-opacity: 0.95; transform: scale(1); }
+        50% { stroke-opacity: 0.45; transform: scale(1.04); }
+      }
+      @keyframes rotateCorona {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(-360deg); }
+      }
+      .eclipse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: eclipsePulse 3.4s ease-in-out infinite;
+      }
+      .corona {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: rotateCorona 22s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Crimson Shadow & Ink Frame -->
+  <polygon points="14,10 894,6 888,214 6,216" fill="#E60012"/>
+  <polygon points="8,4 888,2 882,208 2,210" fill="#0B0B0E" stroke="#FAFAFA" stroke-width="2.5"/>
+
+  <!-- Dramatic Diagonal Slash Accent -->
+  <polygon points="620,2 888,2 882,208 550,208" fill="url(#umbra-dots)"/>
+  <line x1="622" y1="2" x2="552" y2="208" stroke="#E60012" stroke-width="3"/>
+
+  <!-- Top Badges -->
+  <g transform="translate(22, 16) skewX(-12)">
+    <rect x="0" y="0" width="280" height="28" fill="#E60012" stroke="#FAFAFA" stroke-width="1.8"/>
+    <text x="14" y="19" fill="#FAFAFA" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.8">★ MAIN PALACE // HIGHLIGHT QUEST</text>
+  </g>
+  <g transform="translate(314, 16) skewX(-12)">
+    <rect x="0" y="0" width="90" height="28" fill="#FAFAFA"/>
+    <text x="45" y="19" text-anchor="middle" fill="#0B0B0E" class="display" font-size="15">S-RANK</text>
+  </g>
+
+  <!-- Title -->
+  <text x="26" y="88" fill="#FAFAFA" class="display" font-size="40" letter-spacing="1.5">PROJECT UMBRA</text>
+  <rect x="26" y="96" width="160" height="3" fill="#E60012"/>
+
+  <!-- Description -->
+  <text x="26" y="122" fill="#FAFAFA" class="ui" font-size="13.5" font-weight="600">Game Development Project · Built with Team Umbra for ASE Lab</text>
+  <text x="26" y="143" fill="#9CA3AF" class="ui" font-size="12.5">Role: Game Designer — shaping core gameplay systems, worldbuilding, NPC/item/event</text>
+  <text x="26" y="160" fill="#9CA3AF" class="ui" font-size="12.5">architecture, and UI/UX direction inside Unity with custom shaders &amp; pixel art.</text>
+
+  <!-- Tech Tags -->
+  <g transform="translate(26, 174) skewX(-12)">
+    <rect x="0" y="0" width="66" height="22" fill="#262630" stroke="#FAFAFA" stroke-width="1"/>
+    <text x="33" y="15" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">UNITY</text>
+
+    <rect x="74" y="0" width="44" height="22" fill="#262630" stroke="#FAFAFA" stroke-width="1"/>
+    <text x="96" y="15" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">C#</text>
+
+    <rect x="126" y="0" width="136" height="22" fill="#262630" stroke="#E60012" stroke-width="1"/>
+    <text x="194" y="15" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">SHADERLAB / HLSL</text>
+
+    <rect x="270" y="0" width="84" height="22" fill="#262630" stroke="#FAFAFA" stroke-width="1"/>
+    <text x="312" y="15" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">ASEPRITE</text>
+
+    <rect x="362" y="0" width="68" height="22" fill="#262630" stroke="#FAFAFA" stroke-width="1"/>
+    <text x="396" y="15" text-anchor="middle" fill="#FAFAFA" class="mono" font-size="10.5" font-weight="700">FIGMA</text>
+  </g>
+
+  <!-- Right Side: Animated Umbra Eclipse Emblem + CTA -->
+  <g transform="translate(744, 92)">
+    <circle class="corona" cx="0" cy="0" r="56" fill="none" stroke="#E60012" stroke-width="2" stroke-dasharray="10 6 3 6"/>
+    <circle class="eclipse-ring" cx="0" cy="0" r="42" fill="#E60012" fill-opacity="0.22" stroke="#FAFAFA" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="34" fill="#0B0B0E"/>
+    <circle cx="10" cy="-6" r="27" fill="#0B0B0E"/>
+    <polygon points="0,-16 4,-4 16,-4 6,4 10,16 0,9 -10,16 -6,4 -16,-4 -4,-4" fill="#FAFAFA" opacity="0.9"/>
+  </g>
+
+  <!-- Explore Button -->
+  <g transform="translate(662, 166) skewX(-12)">
+    <rect x="3" y="3" width="182" height="28" fill="#E60012"/>
+    <rect x="0" y="0" width="182" height="28" fill="#FAFAFA" stroke="#0B0B0E" stroke-width="1.5"/>
+    <text x="91" y="19" text-anchor="middle" fill="#0B0B0E" class="display" font-size="14" letter-spacing="0.8">EXPLORE REPO ↗</text>
+  </g>
+</svg>
